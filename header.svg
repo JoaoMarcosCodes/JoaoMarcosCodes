@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212">
+<title>JM</title>
+<defs>
+<linearGradient id="ink" x2="1" y2=".3"><stop stop-color="#11182e"/><stop offset="1" stop-color="#0a1124"/></linearGradient>
+<linearGradient id="light"><stop stop-color="#6371ff"/><stop offset=".5" stop-color="#7ddcff"/><stop offset="1" stop-color="#8b89ff"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="6" cy="7" r="1" fill="#516797" opacity=".5"/></pattern>
+</defs>
+<rect width="1200" height="212" rx="20" fill="url(#ink)"/>
+<rect width="1200" height="212" rx="20" fill="url(#dots)"/>
+<path d="M58 70h55v51q0 26-26 26-24 0-26-23M139 147V70h2l31 47 31-47h2v77" fill="none" stroke="#f5f8ff" stroke-width="14" stroke-linejoin="round"/>
+<circle cx="232" cy="141" r="8" fill="#7ddcff"/>
+<path d="M276 100v12 M285 99v14 M294 96v20 M303 93v26 M312 90v32 M321 88v36 M330 87v38 M339 86v40 M348 85v42 M357 83v46 M366 80v52 M375 75v62 M384 70v72 M393 65v82 M402 60v92 M411 56v100 M420 51v110 M429 46v120 M438 42v128 M447 38v136 M456 37v138 M465 37v138 M474 41v130 M483 47v118 M492 55v102 M501 65v82 M510 75v62 M519 84v44 M528 91v30 M537 95v22 M546 97v18 M555 96v20 M564 94v24 M573 91v30 M582 90v32 M591 90v32 M600 93v26 M609 96v20 M618 98v16 M627 100v12 M636 99v14 M645 96v20 M654 92v28 M663 87v38 M672 83v46 M681 80v52 M690 76v60 M699 71v70 M708 64v84 M717 55v102 M726 46v120 M735 38v136 M744 34v144 M753 34v144 M762 39v134 M771 46v120 M780 55v102 M789 62v88 M798 67v78 M807 69v74 M816 70v72 M825 69v74 M834 70v72 M843 73v66 M852 77v58 M861 83v46 M870 90v32 M879 95v22 M888 99v14 M897 100v12 M906 98v16 M915 96v20 M924 92v28 M933 90v32 M942 90v32 M951 92v28 M960 94v24 M969 96v20 M978 96v20 M987 93v26 M996 88v36 M1005 81v50 M1014 74v64 M1023 70v72 M1032 67v78 M1041 67v78 M1050 66v80 M1059 63v86 M1068 57v98 M1077 48v116 M1086 38v136 M1095 30v152 M1104 26v160 M1113 28v156 M1122 36v140 M1131 48v116 M1140 62v88 M1149 74v64" stroke="url(#light)" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
